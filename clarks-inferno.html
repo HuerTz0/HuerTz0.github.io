@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clark's Inferno — Shouvik Dev</title>
+  <meta name="description" content="Clark's Inferno: a 2D puzzle-platformer from ICT Game Jam Summer 2026 where you rotate the world. Gameplay demo, synopsis, and links." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav-wrap" id="top">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SD</span>
+        <span class="brand-name">Shouvik Dev</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="is-active" href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="casting.html">Casting</a></li>
+        <li><a class="nav-resume" href="resume.pdf" download>Resume ↓</a></li>
+        <li><a class="nav-cta" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="game-page">
+      <div class="container">
+        <a class="back-link reveal" href="index.html#projects">← All projects</a>
+
+        <div class="game-head reveal">
+          <p class="kicker">Game · ICT Game Jam Summer 2026</p>
+          <h1>Clark's Inferno</h1>
+          <p class="game-lead">
+            A 2D puzzle-platformer where you do not move the pirate.
+            You turn the whole level around him.
+          </p>
+        </div>
+
+        <div class="demo-frame reveal">
+          <video controls playsinline preload="metadata">
+            <source src="clarks-inferno-demo.mp4" type="video/mp4" />
+            Your browser cannot play this video.
+          </video>
+        </div>
+        <p class="demo-caption reveal">Gameplay demo · Godot · GDScript</p>
+
+        <div class="game-grid">
+          <article class="game-copy reveal">
+            <h2>Synopsis</h2>
+            <p>
+              Clark was a two peg legged pirate washed ashore on an island.
+              After discovering a mystical wheel, he was damned to Davy Jones' Locker.
+              Once there, he broke both of his peg legs. Now only having the wheel
+              to navigate, he must turn the infernal labyrinth on its head in order
+              to escape his eternal damnation.
+            </p>
+            <p class="muted">
+              A not-for-profit project by VV Studios. Music: Piano Black by The Seatbelts,
+              Flamewall by Camelia, Four Brave Champions by David Orr.
+            </p>
+            <div class="game-links">
+              <a class="btn btn-primary" href="https://itch.io/jam/ict-game-jam-summer-2026/rate/4829599" target="_blank" rel="noopener">View on itch.io →</a>
+              <a class="btn btn-ghost" href="https://github.com/HuerTz0/GameJam-2026" target="_blank" rel="noopener">Source on GitHub</a>
+            </div>
+          </article>
+
+          <aside class="game-facts reveal">
+            <h2>Credits</h2>
+            <ul>
+              <li><span class="fact-label">Team</span><span>VV Studios</span></li>
+              <li><span class="fact-label">My role</span><span>Lead programmer and developer</span></li>
+              <li><span class="fact-label">With</span><span>Omar Hamada and Soren Barua (developers and artists)</span></li>
+              <li><span class="fact-label">Jam</span><span>ICT Game Jam Summer 2026</span></li>
+              <li><span class="fact-label">Engine</span><span>Godot · GDScript</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shouvik Dev · Los Angeles, CA</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
