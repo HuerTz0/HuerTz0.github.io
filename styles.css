@@ -241,6 +241,18 @@ img, svg { display: block; }
   border-radius: 50%; background: var(--accent); opacity: .7;
 }
 
+.card-links { margin-top: auto; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+.card-link {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 10px;
+  border: 1px solid var(--border-strong); background: rgba(255,255,255,.03);
+  font-size: 13.5px; font-weight: 600; color: var(--text);
+  transition: border-color .2s, background .2s, color .2s, transform .2s;
+}
+.card-link svg { width: 16px; height: 16px; }
+.card-link:hover {
+  border-color: var(--accent); background: var(--accent-soft); color: var(--accent-2); transform: translateY(-2px);
+}
+
 /* CASTING */
 .casting-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 26px; }
 .casting-card {
