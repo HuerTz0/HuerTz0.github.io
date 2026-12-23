@@ -78,7 +78,6 @@ img, svg { display: block; }
   border: 2px solid transparent; transition: background .15s, color .15s, border-color .15s;
 }
 .nav-links a:hover { border-color: var(--ink); background: var(--yellow); }
-.nav-links a.is-active { background: var(--yellow); border-color: var(--ink); }
 .nav-links a.nav-resume { border-color: var(--ink); background: var(--paper); }
 .nav-links a.nav-resume:hover { background: var(--yellow); }
 .nav-links .nav-cta {
