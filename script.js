@@ -57,6 +57,52 @@ document.querySelectorAll(".reveal").forEach((el, i) => {
   io.observe(el);
 });
 
+// Reduce motion button in the footer
+const root = document.documentElement;
+const motionBtn = document.querySelector(".motion-toggle");
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const readMotionPref = () => {
+  try {
+    return localStorage.getItem("reduce-motion") === "1";
+  } catch (err) {
+    return false;
+  }
+};
+const applyMotion = (on) => {
+  root.classList.toggle("reduce-motion", on);
+  if (motionBtn) {
+    motionBtn.setAttribute("aria-pressed", String(on));
+    motionBtn.textContent = on ? "Animations off" : "Reduce motion";
+  }
+};
+applyMotion(readMotionPref());
+if (motionBtn) {
+  motionBtn.addEventListener("click", () => {
+    const on = !root.classList.contains("reduce-motion");
+    applyMotion(on);
+    try {
+      localStorage.setItem("reduce-motion", on ? "1" : "0");
+    } catch (err) {
+      /* Private mode can block storage. The button still works for this page. */
+    }
+  });
+}
+
+// Back to top links: work every time, even when #top is already in the URL
+document.querySelectorAll('a[href="#top"]').forEach((link) =>
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    const calm = prefersReducedMotion.matches || root.classList.contains("reduce-motion");
+    window.scrollTo({
+      top: 0,
+      behavior: calm ? "auto" : "smooth",
+    });
+    if (history.replaceState) {
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+  })
+);
+
 // Placeholder buttons in casting section
 document.querySelectorAll("[data-placeholder]").forEach((btn) => {
   btn.addEventListener("click", () => {

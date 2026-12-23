@@ -455,6 +455,13 @@ img, svg { display: block; }
 .footer { background: var(--ink); color: var(--paper); padding: 24px 0; font-family: var(--font-mono); font-size: 12.5px; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
 .footer a:hover { color: var(--yellow); }
+.footer-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.motion-toggle {
+  background: none; border: 1px solid currentColor; color: inherit;
+  font: inherit; padding: 4px 10px; cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.motion-toggle:hover, .motion-toggle[aria-pressed="true"] { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
 
 /* REVEAL */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
@@ -464,6 +471,14 @@ img, svg { display: block; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .ticker-track { animation: none; }
 }
+/* "Reduce motion" button in the footer */
+html.reduce-motion { scroll-behavior: auto; }
+html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+html.reduce-motion .reveal { opacity: 1; transform: none; }
+html.reduce-motion .ticker-track { transform: none; }
 
 /* RESPONSIVE */
 @media (max-width: 960px) {
