@@ -254,6 +254,8 @@ img, svg { display: block; }
 .art-pickup .art-glyph { color: var(--ink); }
 .art-macro { background: #5a36c9; }
 .art-club { background: var(--pink); }
+.art-vihara { background: var(--ink); }
+.art-vihara .art-glyph { color: var(--yellow); }
 
 .card-body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
 .card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
